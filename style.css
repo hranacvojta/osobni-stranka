@@ -516,3 +516,68 @@ footer {
     background-color: var(--surface);
   }
 }
+@media (forced-colors: active) {
+  :root {
+    --bg: Canvas;
+    --surface: Canvas;
+    --surface-alt: Canvas;
+    --header-bg: Canvas;
+    --text: CanvasText;
+    --text-muted: CanvasText;
+    --accent: LinkText;
+    --accent-hover: ActiveText;
+    --border: CanvasText;
+    --shadow: none;
+  }
+
+  .card,
+  table,
+  .site-header nav ul {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 0.125rem solid CanvasText;
+    box-shadow: none;
+  }
+
+  .site-header {
+    background-color: Canvas;
+    border-bottom: 0.125rem solid CanvasText;
+  }
+
+  footer {
+    border-top: 0.125rem solid CanvasText;
+  }
+
+  .nav-menu summary,
+  .site-header nav a,
+  .skip-link {
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 0.125rem solid ButtonBorder;
+  }
+
+  .nav-menu summary:hover,
+  .site-header nav a:hover {
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  a:visited {
+    color: VisitedText;
+  }
+
+  :focus-visible,
+  main:focus-visible,
+  .skip-link:focus-visible,
+  .nav-menu summary:focus-visible,
+  .site-header nav a:focus-visible,
+  a:focus-visible {
+    outline: 0.1875rem solid Highlight;
+    outline-offset: 0.1875rem;
+  }
+}
