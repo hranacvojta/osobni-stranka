@@ -55,14 +55,15 @@ img {
 }
 
 a {
-  color: var(--accent);
+color: var(--accent);
   text-decoration-thickness: 0.08em;
   text-underline-offset: 0.2em;
-  transition: color 0.2s ease;
+  transition: color 0.2s ease, text-underline-offset 0.2s ease;
 }
 
 a:hover {
   color: var(--accent-hover);
+  text-underline-offset: 0.32em;
 }
 
 :focus-visible {
@@ -243,13 +244,25 @@ h3 {
   font-size: 1.15rem;
   line-height: 1.35;
 }
+@keyframes card-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .card {
-  background-color: var(--surface);
+background-color: var(--surface);
   border: 0.0625rem solid var(--border);
   border-radius: var(--radius);
   padding: 1.25rem;
   box-shadow: var(--shadow);
+  animation: card-fade-in 0.35s ease-out;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -461,5 +474,26 @@ footer {
     max-width: 80rem;
     padding-inline: 2rem;
     gap: 3rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after,
+  a,
+  .card,
+  .nav-menu summary,
+  .nav-menu summary::after,
+  .site-header nav a {
+    animation: none;
+    transition: none;
+  }
+
+  #projekty article.card:hover {
+    transform: none;
   }
 }
