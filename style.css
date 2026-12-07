@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --bg: #f2f6f3;
   --surface: #ffffff;
   --surface-alt: #e6efe9;
@@ -10,6 +11,21 @@
   --border: #64786c;
   --shadow: 0 0.25rem 0.875rem rgba(11, 56, 29, 0.08);
   --radius: 0.75rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0b140e;
+    --surface: #122117;
+    --surface-alt: #192e20;
+    --header-bg: rgba(11, 20, 14, 0.94);
+    --text: #eaf3ec;
+    --text-muted: #b6c9bc;
+    --accent: #4ade80;
+    --accent-hover: #86efac;
+    --border: #3d5c47;
+    --shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.45);
+  }
 }
 
 *,
