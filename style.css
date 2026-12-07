@@ -497,3 +497,22 @@ footer {
     transform: none;
   }
 }
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --header-bg: var(--bg);
+  }
+
+  .site-header,
+  .card,
+  .site-header nav ul {
+    backdrop-filter: none;
+  }
+
+  .site-header {
+    background-color: var(--bg);
+  }
+
+  .card {
+    background-color: var(--surface);
+  }
+}
